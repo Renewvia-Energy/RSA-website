@@ -685,3 +685,32 @@ footer .logo {
 .news-all-title {
 	margin-top: 3rem;
 }
+
+/* #region Shared Renewvia footer */
+.footer-logo {
+	display: inline-flex;
+	background: var(--white);
+	padding: 0.5rem 0.9rem;
+	border-radius: 8px;
+}
+.footer-logo img {
+	height: 2.5rem;
+}
+.footer-badges {
+	display: flex;
+	gap: 0.75rem;
+	align-items: center;
+	flex-wrap: wrap;
+}
+.nabcep-badge {
+	display: inline-block;
+	background: var(--white);
+	padding: 0.5rem;
+	border-radius: 20px;
+	margin-top: 0.5rem;
+	height: 7rem;
+}
+.nabcep-badge img {
+	height: 100%;
+}
+/* #endregion */
