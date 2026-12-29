@@ -702,13 +702,16 @@ footer .logo {
 	align-items: center;
 	flex-wrap: wrap;
 }
+.footer-badges .b-corp-badge,
+.nabcep-badge {
+	height: 5rem;
+}
 .nabcep-badge {
 	display: inline-block;
 	background: var(--white);
 	padding: 0.5rem;
 	border-radius: 20px;
 	margin-top: 0.5rem;
-	height: 7rem;
 }
 .nabcep-badge img {
 	height: 100%;
