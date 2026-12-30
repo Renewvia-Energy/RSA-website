@@ -58,6 +58,8 @@ header {
 
 header .logo {
 	padding-left: var(--container-padding);
+	flex-shrink: 0;
+	margin-right: 2rem;
 }
 
 .logo {
@@ -66,7 +68,7 @@ header .logo {
 }
 
 .logo img {
-	height: 3rem;
+	height: 2.4rem;
 }
 
 ul.menu {
@@ -76,6 +78,7 @@ ul.menu {
 }
 
 ul.menu a {
+	white-space: nowrap;
 	text-decoration: none;
 	color: var(--text-primary);
 	font-weight: 500;
@@ -545,7 +548,7 @@ footer .logo {
 	}
 
 	.logo img {
-		height: 2.5rem;
+		height: 2.1rem;
 	}
 
 	.hero-content {
@@ -689,12 +692,9 @@ footer .logo {
 /* #region Shared Renewvia footer */
 .footer-logo {
 	display: inline-flex;
-	background: var(--white);
-	padding: 0.5rem 0.9rem;
-	border-radius: 8px;
 }
 .footer-logo img {
-	height: 2.5rem;
+	height: 2.2rem;
 }
 .footer-badges {
 	display: flex;
