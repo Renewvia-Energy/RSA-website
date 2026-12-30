@@ -717,3 +717,34 @@ footer .logo {
 	height: 100%;
 }
 /* #endregion */
+
+/* ---- Home hero refresh (mirrors renewvia.com landing) ---- */
+.hero { padding: 7rem 0 3.5rem; }
+.hero-content { grid-template-columns: 3fr 2fr; gap: 3rem; }
+.hero-text .hero-lead { font-size: 1.3rem; line-height: 1.5; opacity: 1; margin-bottom: 1rem; }
+.hero-text .hero-body { font-size: 1.05rem; line-height: 1.6; opacity: 0.85; margin-bottom: 0; }
+.hero-video {
+	background: none;
+	padding: 0;
+	height: auto;
+	aspect-ratio: 16 / 9;
+	border-radius: 12px;
+	overflow: hidden;
+	max-width: 460px;
+	width: 100%;
+	justify-self: end;
+}
+.hero-video iframe { display: block; }
+
+.stats-ribbon { background: #2F3A33; color: #fff; padding: 2.25rem 0; }
+.ribbon-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1.5rem; text-align: center; }
+.ribbon-number { display: block; font-size: 2rem; font-weight: 300; line-height: 1.2; letter-spacing: 0.01em; }
+.ribbon-label { display: block; font-size: 0.85rem; opacity: 0.85; margin-top: 0.35rem; }
+
+@media (max-width: 910px) {
+	.hero-content { grid-template-columns: 1fr; }
+	.hero-video { justify-self: center; max-width: 100%; }
+	.ribbon-grid { grid-template-columns: repeat(2, 1fr); row-gap: 1.75rem; }
+	.ribbon-stat:last-child { grid-column: 1 / -1; }
+	.ribbon-number { font-size: 1.6rem; }
+}
